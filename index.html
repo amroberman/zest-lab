@@ -310,7 +310,7 @@ function controlPoints(){
  const ex=P[P.length-1];let s=ex[0]<W/2?0:1;
  const bounds=secs.slice(1).map(el=>pr(el).y);
  let y=ex[1];
- P.push([(ex[0]+edge(s))/2,y+60,40]);
+ P.push([(ex[0]+edge(s))/2,y-6,40],[edge(s),y+16,0]);
  bounds.forEach((by,k)=>{
   const yA=by-70;let i=0;
   for(let yy=y+260;yy<yA-120;yy+=300,i++)P.push([edge(s)+dir(s)*(i%2?7:0),yy,i%2?45:-45]);
