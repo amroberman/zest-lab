@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Zest Lab flavored vitamin water. Hydration, with a twist.">
+<title>Zest Lab — Hydration, with a twist.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+
+:root{--accent:#ffbf28;--accent2:#ff7c29;--ink:#15151b;--soft:#fff7df;--glow:#ffbe2844;--card:#fff;--muted:#6f6f77}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",Arial,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden;transition:background .6s,color .6s}button,input{font:inherit}button{cursor:pointer}.shell{max-width:1180px;margin:auto;padding:0 22px}.eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:800;text-transform:uppercase;letter-spacing:.13em;font-size:.72rem}.eyebrow:before{content:"";width:26px;height:2px;background:currentColor}.pill,.nav-cta,.shop{border:0;border-radius:999px;font-weight:800}.nav{height:75px;display:flex;align-items:center;justify-content:space-between;position:relative;z-index:5}.logo{font-size:1.5rem;font-weight:900;letter-spacing:-.08em;text-decoration:none;color:var(--ink)}.logo b{display:inline-grid;place-items:center;width:23px;height:23px;background:var(--accent);border-radius:50%;font-size:.7rem;margin-right:3px;vertical-align:2px}.links{display:flex;gap:26px;align-items:center}.links a{font-size:.9rem;font-weight:700;text-decoration:none}.nav-cta{padding:11px 17px;background:var(--ink);color:#fff}.hamburger{display:none;border:0;background:transparent;font-size:1.5rem}.hero{min-height:calc(100vh - 75px);display:grid;align-items:center;position:relative;overflow:hidden;background:radial-gradient(circle at 87% 34%,var(--soft),#fff 47%)}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;background:var(--accent);opacity:.18;filter:blur(1px)}.hero:before{width:470px;height:470px;right:-210px;top:0}.hero:after{width:170px;height:170px;left:-75px;bottom:4%}.hero-inner{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:20px;padding:50px 0 70px}.hero h1{font-size:clamp(4rem,8vw,8.2rem);line-height:.82;letter-spacing:-.105em;margin:16px 0 27px;max-width:690px}.hero h1 em{font-style:normal;color:var(--accent2)}.hero p{font-size:1.1rem;line-height:1.6;max-width:470px;color:#45454d}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.shop{padding:15px 23px;background:var(--ink);color:#fff;text-decoration:none;box-shadow:0 12px 22px #1112}.shop.light{color:var(--ink);background:#fff;border:1px solid #ddd;box-shadow:none}.bottle-stage{position:relative;height:560px;display:grid;place-items:center}.orb{position:absolute;width:410px;height:410px;border-radius:50%;background:radial-gradient(circle at 34% 30%,#fff9,transparent 31%),var(--accent);opacity:.92;transition:background .6s}.dots{position:absolute;inset:0;background-image:radial-gradient(var(--accent2) 1.3px,transparent 1.3px);background-size:20px 20px;mask-image:linear-gradient(130deg,transparent 20%,#000);opacity:.25}.bottle{--bottle:var(--accent);--bottle2:var(--accent2);width:170px;height:430px;position:relative;z-index:1;transform:rotate(10deg);filter:drop-shadow(0 26px 18px #1b1b292b);transition:transform .7s cubic-bezier(.2,.8,.2,1),filter .5s}.bottle:hover{transform:rotate(-5deg) translateY(-13px) scale(1.05)}.cap{position:absolute;z-index:3;left:57px;top:0;width:58px;height:47px;border-radius:12px 12px 4px 4px;background:linear-gradient(90deg,#e7e7e7,#fff,#bbb);border:2px solid #aaa}.neck{position:absolute;z-index:2;left:61px;top:39px;width:50px;height:57px;border-radius:5px 5px 17px 17px;background:linear-gradient(90deg,#ffffffa8,#ffffffdb,#ffffff87);border:1px solid #ddd}.glass{position:absolute;inset:77px 3px 0;border-radius:31px 31px 43px 43px;background:linear-gradient(105deg,#ffffffb3 0 17%,transparent 18% 76%,#ffffff8c 82%),linear-gradient(180deg,#fff9,#fff5);border:2px solid #eee;overflow:hidden}.liquid{position:absolute;bottom:0;width:100%;height:76%;background:linear-gradient(135deg,var(--bottle),var(--bottle2));transition:background .6s}.liquid:before{content:"";position:absolute;top:-13px;left:-8%;width:116%;height:27px;border-radius:50%;background:#fff5}.label{position:absolute;z-index:4;left:12px;right:12px;top:170px;height:140px;background:#fffffff5;border-radius:7px;display:grid;place-content:center;text-align:center;box-shadow:0 3px 8px #3332}.label small{font-weight:900;font-size:.56rem;letter-spacing:.18em}.label strong{font-size:1.95rem;line-height:.75;letter-spacing:-.12em}.label span{margin-top:11px;font-size:.61rem;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}.scroll-note{position:absolute;bottom:28px;left:22px;display:flex;gap:8px;align-items:center;font-size:.75rem;font-weight:800}.scroll-note i{width:20px;height:31px;border:2px solid #222;border-radius:12px;position:relative}.scroll-note i:after{content:"";position:absolute;width:3px;height:7px;background:#222;border-radius:3px;top:5px;left:7px;animation:scroll 1.6s infinite}@keyframes scroll{50%{transform:translateY(9px);opacity:0}}section{padding:105px 0}.flavor-nav{position:sticky;top:0;z-index:4;background:#fffd;border-bottom:1px solid #eee;backdrop-filter:blur(14px)}.flavor-tabs{height:70px;display:flex;gap:10px;align-items:center;overflow:auto;scrollbar-width:none}.flavor-tabs button{white-space:nowrap;border:1px solid #ddd;border-radius:999px;padding:10px 15px;background:#fff;font-weight:800;transition:.25s}.flavor-tabs button.active{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:0 6px 18px var(--glow)}.flavor-section{background:linear-gradient(125deg,var(--soft),#fff 52%);min-height:650px;display:grid;align-items:center}.flavor-layout{display:grid;grid-template-columns:.8fr 1.2fr;align-items:center;gap:90px}.flavor-copy h2,.section-title{font-size:clamp(2.8rem,6vw,5.4rem);line-height:.88;letter-spacing:-.085em;margin:14px 0 22px}.flavor-copy p{font-size:1.1rem;max-width:480px;line-height:1.7;color:#4f4f56}.taste{display:flex;gap:8px;flex-wrap:wrap;margin:27px 0}.taste span{padding:8px 11px;border-radius:99px;background:#fff;border:1px solid #eee;font-size:.81rem;font-weight:800}.flavor-info{font-size:.9rem;font-weight:700;color:#53535a}.flavor-bottle-wrap{height:500px;display:grid;place-items:center;position:relative}.flavor-bottle-wrap:before{content:"";width:375px;height:375px;border-radius:34% 66% 57% 43%/41% 40% 60% 59%;background:var(--accent);position:absolute;opacity:.25;animation:blob 8s ease-in-out infinite}@keyframes blob{50%{border-radius:62% 38% 39% 61%/52% 65% 35% 48%;transform:rotate(18deg)}}.flavor-bottle-wrap .bottle{transform:scale(1.08) rotate(-10deg)}.flavor-bottle-wrap .bottle:hover{transform:scale(1.14) rotate(4deg)}.numbers{background:var(--ink);color:#fff;padding:55px 0}.number-grid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:20px}.number-grid strong{display:block;font-size:clamp(2.7rem,6vw,5rem);line-height:1;letter-spacing:-.08em;color:var(--accent)}.number-grid span{font-size:.85rem;color:#ddd}.quiz{background:#f6f6f8}.quiz-box{max-width:790px;margin:0 auto;background:#fff;border-radius:30px;padding:clamp(25px,5vw,65px);box-shadow:0 22px 70px #17172a12}.quiz-head{text-align:center}.quiz-head p{color:var(--muted)}.answers{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}.answer{background:#f8f8fa;border:1px solid #eee;border-radius:15px;padding:17px;text-align:left;font-weight:800;transition:.25s}.answer:hover,.answer:focus-visible{transform:translateY(-4px);background:var(--soft);border-color:var(--accent);box-shadow:0 12px 24px var(--glow)}.result{display:none;text-align:center;padding:25px 0 0}.result strong{font-size:2.1rem;letter-spacing:-.07em;color:var(--accent2);display:block}.ingredients{overflow:hidden;position:relative}.ingredients:after{content:"✦";font-size:34rem;color:var(--soft);position:absolute;right:-5rem;top:-10rem;z-index:-1}.ingredient-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:40px}.ingredient{border-radius:20px;padding:25px;min-height:210px;background:#f7f7f9;transition:.3s}.ingredient:hover{transform:translateY(-8px);background:var(--soft);box-shadow:0 15px 30px var(--glow)}.ingredient .emoji{font-size:2.4rem}.ingredient h3{font-size:1.15rem;margin:30px 0 5px}.ingredient p{margin:0;color:var(--muted);font-size:.9rem}.faq{background:#fafafa}.faq-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}.faq-list{border-top:1px solid #ddd}.faq-list details{border-bottom:1px solid #ddd;padding:19px 0}.faq-list summary{font-size:1.05rem;font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between}.faq-list summary:after{content:"+";font-size:1.4rem;color:var(--accent2)}.faq-list details[open] summary:after{content:"–"}.faq-list p{color:var(--muted);line-height:1.65;max-width:600px}.signup{padding:105px 0;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#17151b;text-align:center}.signup h2{font-size:clamp(3.2rem,7vw,6.7rem);line-height:.83;letter-spacing:-.1em;margin:14px auto 22px;max-width:760px}.signup p{font-weight:600}.email-form{display:flex;max-width:510px;margin:29px auto 0;background:#fff;border-radius:999px;padding:6px}.email-form input{min-width:0;flex:1;border:0;padding:10px 15px;outline:0;background:transparent}.email-form button{border:0;border-radius:999px;background:var(--ink);color:white;font-weight:800;padding:13px 19px}.form-note{font-size:.76rem;margin:11px 0 0;min-height:20px}.sticky-shop{position:fixed;z-index:6;right:20px;bottom:20px;padding:15px 19px;background:var(--ink);color:white;text-decoration:none;border-radius:999px;font-weight:900;box-shadow:0 15px 30px #1114;transition:.25s}.sticky-shop:hover{transform:translateY(-4px);background:var(--accent2)}footer{padding:45px 0;background:#15151b;color:#fff}.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}.footer-grid p{color:#c8c8ce;max-width:330px}.footer-grid a{display:block;color:#fff;text-decoration:none;margin:9px 0;font-size:.88rem}.legal{border-top:1px solid #37373d;margin-top:35px;padding-top:17px;color:#aaa;font-size:.75rem;display:flex;justify-content:space-between;gap:10px}.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}.reveal.show{opacity:1;transform:none}@media(max-width:760px){.links{display:none}.links.open{display:flex;position:absolute;top:70px;left:0;right:0;flex-direction:column;align-items:flex-start;padding:22px;background:#fff;box-shadow:0 15px 30px #1111}.hamburger{display:block}.hero-inner,.flavor-layout,.faq-layout{grid-template-columns:1fr}.hero-inner{padding:35px 0 70px}.hero-copy{order:2}.bottle-stage{height:370px;order:1}.orb{width:290px;height:290px}.bottle{transform:scale(.78) rotate(10deg)}.bottle:hover{transform:scale(.82) rotate(-3deg)}.scroll-note{display:none}.flavor-section{min-height:auto}.flavor-layout{gap:15px}.flavor-bottle-wrap{height:385px;order:-1}.flavor-bottle-wrap:before{width:280px;height:280px}.flavor-bottle-wrap .bottle{transform:scale(.77) rotate(-10deg)}.flavor-bottle-wrap .bottle:hover{transform:scale(.82) rotate(4deg)}section{padding:76px 0}.number-grid{grid-template-columns:1fr}.ingredient-grid{grid-template-columns:1fr 1fr}.ingredient{min-height:170px;padding:18px}.ingredient h3{margin-top:18px}.answers{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}.legal{display:block}.legal span{display:block;margin:7px 0}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+/* ===== Interactive upgrade ===== */
+html:not(.js) .reveal{opacity:1;transform:none}
+.hero-inner{padding-left:22px;padding-right:22px}
+.sticky-shop{opacity:0;transform:translateY(16px);pointer-events:none}.sticky-shop.on{opacity:1;transform:none;pointer-events:auto}.sticky-shop.on:hover{transform:translateY(-4px)}
+[id]{scroll-margin-top:72px}
+[hidden]{display:none!important}
+.progress{position:fixed;top:0;left:0;height:4px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),var(--accent2));z-index:20;pointer-events:none}
+.links a:focus-visible,.shop:focus-visible,.nav-cta:focus-visible,.flavor-tabs button:focus-visible,.round:focus-visible,.chip:focus-visible,.seg button:focus-visible,.answer:focus-visible,.sticky-shop:focus-visible,.email-form button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.email-form:focus-within{box-shadow:0 0 0 3px var(--ink)}
+.bottle-btn{border:0;background:none;padding:0;display:block;cursor:pointer;color:inherit;font:inherit}
+.bottle-btn:focus-visible{outline:3px solid var(--ink);outline-offset:12px;border-radius:40px}
+.tilt{--spin:0deg;--zoom:1;--tx:0deg;--ty:0deg;--hs:1;position:relative;z-index:1;transform:perspective(900px) rotateX(var(--ty)) rotateY(var(--tx)) rotate(var(--spin)) scale(calc(var(--hs) * var(--zoom)));transition:transform .25s ease-out}
+.bottle-stage .bottle{transform:rotate(10deg)}
+.bottle-stage .bottle:hover{transform:rotate(4deg) translateY(-8px)}
+.bottle.wiggle{animation:wiggle .7s cubic-bezier(.2,.8,.2,1)}
+@keyframes wiggle{0%,100%{rotate:0deg}25%{rotate:-14deg}50%{rotate:10deg}75%{rotate:-5deg}}
+.tap-hint{position:absolute;bottom:44px;left:8%;z-index:2;background:#fff;border-radius:99px;padding:8px 13px;font-size:.75rem;font-weight:800;box-shadow:0 8px 20px #1112;animation:bob 2.4s ease-in-out infinite;pointer-events:none;transition:opacity .4s}
+.tap-hint.gone{opacity:0}
+@keyframes bob{50%{transform:translateY(-6px)}}
+.liquid{left:0;transition:background .6s,height .6s,filter .4s}
+.fizz{position:absolute;inset:0;overflow:hidden}
+.bub{position:absolute;bottom:-12px;border-radius:50%;background:#ffffffa6;animation:rise linear infinite}
+.bub.burst{background:#ffffffe6}
+@keyframes rise{from{transform:translateY(0)}to{transform:translateY(-360px);opacity:0}}
+.liquid.pour{animation:pour .9s cubic-bezier(.2,.8,.2,1)}
+@keyframes pour{from{height:16%}to{height:76%}}
+.still .bub{display:none}
+.ticker{background:var(--ink);color:#fff;overflow:hidden;padding:15px 0}
+.ticker-track{display:flex;width:max-content;animation:tick 28s linear infinite;font-weight:900;font-size:1.3rem;letter-spacing:-.03em;text-transform:uppercase}
+.ticker-track span{padding:0 16px;white-space:nowrap}
+.ticker-track b{color:var(--accent);transition:color .6s}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(-50%)}}
+.flavor-arrows{display:flex;gap:10px;margin-top:26px}
+.round{width:50px;height:50px;border-radius:50%;border:1px solid #ddd;background:#fff;font-weight:900;font-size:1.1rem;transition:.25s}
+.round:hover,.round:focus-visible{background:var(--ink);color:#fff;border-color:var(--ink)}
+.swipe-hint{font-size:.8rem;color:var(--muted);font-weight:700;margin:12px 0 0}
+.flavor-bottle-wrap{touch-action:pan-y;cursor:grab;user-select:none}
+.mix{background:#fff;overflow:hidden}
+.mix-head{text-align:center;margin-bottom:45px}
+.mix-head p{color:var(--muted);font-size:1.05rem}
+.mix-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.mix-panel{background:#f6f6f8;border-radius:30px;padding:clamp(22px,4vw,45px)}
+.mix-step{margin-bottom:30px}
+.mix-step h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;margin:0 0 13px}
+.mix-step h3 span{color:var(--accent2)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border:2px solid transparent;background:#fff;border-radius:999px;padding:9px 16px 9px 9px;font-weight:800;display:inline-flex;align-items:center;gap:9px;transition:.25s;box-shadow:0 3px 10px #11111108}
+.chip i{width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.chip:hover{transform:translateY(-2px)}
+.chip[aria-pressed="true"]{border-color:var(--ink);transform:translateY(-3px);box-shadow:0 10px 20px #11111118}
+.chip[aria-pressed="true"]:after{content:"✓";font-size:.85rem}
+input[type=range]{width:100%;accent-color:var(--accent2);height:28px;cursor:pointer}
+.range-labels{display:flex;justify-content:space-between;font-size:.78rem;font-weight:700;color:var(--muted)}
+.seg{display:inline-flex;background:#fff;border-radius:999px;padding:5px;gap:4px}
+.seg button{border:0;background:transparent;border-radius:999px;padding:10px 18px;font-weight:800;transition:.25s}
+.seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.mix-panel .hero-actions{margin-top:6px}
+.mix-result{text-align:center}
+.mix-stage{--mix1:var(--accent);height:450px;display:grid;place-items:center;position:relative}
+.mix-stage:before{content:"";position:absolute;width:330px;height:330px;border-radius:50%;background:var(--mix1);opacity:.22;transition:background .6s}
+.mix-stage .bottle{transform:rotate(-6deg)}
+.mix-stage .bottle:hover{transform:rotate(2deg) translateY(-8px)}
+.mix-name{font-size:clamp(2.2rem,4.5vw,3.6rem);letter-spacing:-.08em;line-height:.9;margin:0 0 12px}
+.mix-desc{color:#4f4f56;max-width:380px;margin:0 auto;line-height:1.6}
+.mix-note{font-size:.76rem;color:var(--muted);margin-top:16px}
+.quiz-progress{height:7px;background:#eee;border-radius:9px;overflow:hidden;margin:28px 0 10px}
+.quiz-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .45s}
+.quiz-step{font-size:.78rem;font-weight:800;color:var(--muted);text-align:center;margin:0}
+.quiz-q{font-size:1.45rem;letter-spacing:-.03em;text-align:center;margin:14px 0 0}
+.answers.swap{animation:swapin .45s ease}
+@keyframes swapin{from{opacity:0;transform:translateX(24px)}}
+.result{display:block}
+.result strong:focus{outline:none}
+.result-bottle{--r1:var(--accent);--r2:var(--accent2);width:64px;height:140px;margin:18px auto 16px;position:relative;border-radius:20px 20px 26px 26px;border:2px solid #eee;background:linear-gradient(180deg,#fff 0 22%,transparent 22%),linear-gradient(135deg,var(--r1),var(--r2));box-shadow:0 14px 26px #1b1b2922;animation:popin .6s cubic-bezier(.2,.8,.2,1)}
+.result-bottle:before{content:"";position:absolute;width:26px;height:20px;left:17px;top:-20px;border-radius:7px 7px 2px 2px;background:linear-gradient(90deg,#e7e7e7,#fff,#bbb);border:2px solid #aaa}
+@keyframes popin{from{transform:scale(.4) rotate(-20deg);opacity:0}}
+.result-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.signup{position:relative;overflow:hidden}
+.confetto{position:absolute;width:10px;height:14px;border-radius:3px;pointer-events:none;z-index:3}
+@media(max-width:760px){#heroTilt{--hs:.78}.bottle-stage .bottle{transform:rotate(10deg)}.bottle-stage .bottle:hover{transform:rotate(6deg)}.tap-hint{left:auto;right:6%;bottom:26px}.mix-layout{grid-template-columns:1fr;gap:6px}.mix-result{order:-1}.mix-stage{height:330px}.mix-stage .bottle{margin:-50px 0;transform:scale(.66) rotate(-6deg)}.mix-stage .bottle:hover{transform:scale(.68) rotate(0)}.mix-stage:before{width:220px;height:220px}.mix-head{margin-bottom:10px}.ticker-track{font-size:1.05rem}.sticky-shop{display:none}.flavor-arrows{justify-content:flex-start}}
+.tap-hint{z-index:4!important}#twist{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}@media print{#twist{display:none}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<canvas id="twist" aria-hidden="true"></canvas>
+<header class="shell nav"><a class="logo" href="#top"><b>Z</b>ZEST LAB</a><button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="siteLinks">☰</button><nav class="links" id="siteLinks"><a href="#flavors">Flavors</a><a href="#mix">Mix Lab</a><a href="#quiz">Quiz</a><a href="#ingredients">Ingredients</a><a href="#faq">FAQ</a><a class="nav-cta" href="#signup">Stay zesty</a></nav></header>
+<main id="top">
+<section class="hero"><div class="shell hero-inner"><div class="hero-copy"><span class="eyebrow">Vitamin water, reimagined</span><h1>Hydration,<br>with a <em>twist.</em></h1><p>Bright fruit flavor. A splash of vitamins. Zero soda energy. Meet the little lift your water bottle has been waiting for.</p><div class="hero-actions"><a class="shop" href="#flavors">Meet the flavors</a><a class="shop light" href="#mix">Mix your own →</a></div></div><div class="bottle-stage"><div class="dots"></div><div class="orb"></div><div class="tilt" id="heroTilt"><button class="bottle bottle-btn" id="heroBottle" type="button" aria-label="Zest Lab bottle. Tap to switch to the next flavor."><i class="cap"></i><i class="neck"></i><i class="glass"><i class="liquid"></i></i><i class="label"><small>ZEST LAB</small><strong id="labelName">Citrus<br>Spark</strong><span>vitamin water</span></i></button></div><span class="tap-hint" id="tapHint" aria-hidden="true">Tap the bottle ✦</span></div></div><div class="scroll-note"><i></i>SCROLL TO SIP</div></section>
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>Citrus Spark <b>✦</b></span><span>Berry Wave <b>✦</b></span><span>Mint Fresh <b>✦</b></span><span>Tropic Glow <b>✦</b></span><span>Hydration, with a twist <b>✦</b></span><span>Citrus Spark <b>✦</b></span><span>Berry Wave <b>✦</b></span><span>Mint Fresh <b>✦</b></span><span>Tropic Glow <b>✦</b></span><span>Hydration, with a twist <b>✦</b></span></div></div>
+<div class="flavor-nav"><div class="shell flavor-tabs" role="tablist" aria-label="Flavors"><button role="tab" aria-selected="true" aria-controls="flavorPanel" class="active" data-flavor="citrus">01 Citrus Spark</button><button role="tab" aria-selected="false" aria-controls="flavorPanel" tabindex="-1" data-flavor="berry">02 Berry Wave</button><button role="tab" aria-selected="false" aria-controls="flavorPanel" tabindex="-1" data-flavor="mint">03 Mint Fresh</button><button role="tab" aria-selected="false" aria-controls="flavorPanel" tabindex="-1" data-flavor="tropic">04 Tropic Glow</button></div></div>
+<section class="flavor-section" id="flavors"><div class="shell flavor-layout" id="flavorPanel" role="tabpanel" aria-label="Selected flavor"><div class="flavor-bottle-wrap reveal" title="Swipe to change flavor, tap to fizz"><div class="bottle" id="flavorBottle"><i class="cap"></i><i class="neck"></i><i class="glass"><i class="liquid"></i></i><i class="label"><small>ZEST LAB</small><strong id="flavorBottleName">Citrus<br>Spark</strong><span>vitamin water</span></i></div></div><div class="flavor-copy reveal"><span class="eyebrow" id="flavorNumber">Flavor 01</span><h2 id="flavorTitle">Citrus<br>Spark.</h2><p id="flavorDescription">A sunlit squeeze of lemon and orange. Bright enough to wake up your water routine, smooth enough to sip all day.</p><div class="taste" id="tasteTags"><span>lemon</span><span>orange</span><span>sunny</span></div><div class="flavor-info" id="flavorInfo">Yellow-orange · crisp &amp; citrusy</div><div class="flavor-arrows"><button class="round" id="prevFlavor" type="button" aria-label="Previous flavor">←</button><button class="round" id="nextFlavor" type="button" aria-label="Next flavor">→</button></div><p class="swipe-hint">Tip: swipe the bottle, or use the arrow keys on the flavor tabs.</p></div></div></section>
+<section class="numbers"><div class="shell number-grid"><div><strong data-count="4">4</strong><span>bold flavors</span></div><div><strong data-count="16">16</strong><span>Mix Lab combos</span></div><div><strong data-count="1">1</strong><span>simple bottle</span></div></div></section>
+<section class="mix" id="mix"><div class="shell"><div class="mix-head reveal"><span class="eyebrow">Mix Lab</span><h2 class="section-title">Make your<br>own twist.</h2><p>Blend two flavors, dial in the zest, pick your bubbles.</p></div>
+<div class="mix-layout"><div class="mix-panel reveal">
+<div class="mix-step"><h3>1 · Pick up to two flavors</h3><div class="chips" id="mixChips"><button class="chip" type="button" data-mix="citrus" aria-pressed="true" style="--c1:#ffbd28;--c2:#ff742d"><i></i>Citrus Spark</button><button class="chip" type="button" data-mix="berry" aria-pressed="true" style="--c1:#7152c9;--c2:#db4c91"><i></i>Berry Wave</button><button class="chip" type="button" data-mix="mint" aria-pressed="false" style="--c1:#76c985;--c2:#29a47b"><i></i>Mint Fresh</button><button class="chip" type="button" data-mix="tropic" aria-pressed="false" style="--c1:#ff9a3d;--c2:#f05d7d"><i></i>Tropic Glow</button></div></div>
+<div class="mix-step"><h3><label for="zest">2 · Zest level: <span id="zestOut">Balanced</span></label></h3><input id="zest" type="range" min="1" max="5" step="1" value="3" aria-valuetext="Balanced"><div class="range-labels" aria-hidden="true"><span>Mellow</span><span>Max zest</span></div></div>
+<div class="mix-step"><h3 id="bubLabel">3 · Bubbles</h3><div class="seg" role="group" aria-labelledby="bubLabel"><button type="button" data-fizz="1" aria-pressed="true">Sparkling</button><button type="button" data-fizz="0" aria-pressed="false">Still</button></div></div>
+<div class="hero-actions"><button class="shop" type="button" id="shakeMix">Shake it ✦</button><button class="shop light" type="button" id="surpriseMix">Surprise me</button></div>
+</div>
+<div class="mix-result reveal"><div class="mix-stage" id="mixStage"><div class="bottle" id="mixBottle"><i class="cap"></i><i class="neck"></i><i class="glass"><i class="liquid"></i></i><i class="label"><small>ZEST LAB</small><strong id="mixLabel">Citrus<br>Wave</strong><span>mix lab</span></i></div></div><div aria-live="polite"><h3 class="mix-name" id="mixName">Citrus Wave</h3><p class="mix-desc" id="mixDesc">A balanced, sparkling mix: lemon &amp; orange meets blueberry &amp; raspberry.</p></div><p class="mix-note">Just for fun: Zest Lab is a fictional brand, so mixes aren’t for sale.</p></div></div></div></section>
+<section class="quiz" id="quiz"><div class="shell"><div class="quiz-box reveal"><div class="quiz-head"><span class="eyebrow">The unofficial science</span><h2 class="section-title">Find your<br>flavor.</h2><p>Three quick questions. No wrong answers.</p></div><div class="quiz-progress" aria-hidden="true"><i id="quizBar"></i></div><div id="quizQuestion"><p class="quiz-step" id="quizStep" aria-live="polite">Question 1 of 3</p><h3 class="quiz-q" id="quizQ">Your ideal weekend starts with…</h3><div class="answers" id="answers"></div></div><div class="result" id="result" hidden><span class="eyebrow">Your match</span><div class="result-bottle" id="resultBottle"></div><strong id="resultName" tabindex="-1">Citrus Spark</strong><p id="resultText">Bright, easy, and ready for wherever the day goes.</p><div class="result-actions"><button class="shop" type="button" id="seeFlavor">See this flavor</button><button class="shop light" type="button" id="tryAgain">Retake quiz</button></div></div></div></div></section>
+<section class="ingredients" id="ingredients"><div class="shell"><div class="reveal"><span class="eyebrow">Inside the twist</span><h2 class="section-title">Simple things.<br>Big sip energy.</h2></div><div class="ingredient-grid"><article class="ingredient reveal"><div class="emoji">💧</div><h3>Water first</h3><p>Because hydration is the whole point.</p></article><article class="ingredient reveal"><div class="emoji">🍋</div><h3>Fruit flavor</h3><p>Bright profiles inspired by the good stuff.</p></article><article class="ingredient reveal"><div class="emoji">✦</div><h3>Vitamins</h3><p>A splash of vitamins in every bottle.</p></article><article class="ingredient reveal"><div class="emoji">✳</div><h3>Fresh perspective</h3><p>A lively alternative to the usual soda routine.</p></article></div></div></section>
+<section class="faq" id="faq"><div class="shell faq-layout"><div class="reveal"><span class="eyebrow">Good questions</span><h2 class="section-title">No mystery<br>here.</h2></div><div class="faq-list reveal"><details><summary>What is Zest Lab?</summary><p>Zest Lab is a fictional flavored vitamin water brand created for this website design. It is a drink, with fruit-inspired flavor ideas and a clean bottle concept.</p></details><details><summary>Is this a real product?</summary><p>No. Zest Lab is made up for a web-design project. There are no products for sale through this page.</p></details><details><summary>What are the four flavors?</summary><p>Citrus Spark is lemon and orange. Berry Wave is blueberry and raspberry. Mint Fresh is cucumber and mint. Tropic Glow is mango and pineapple.</p></details><details><summary>What is the Mix Lab?</summary><p>A just-for-fun way to blend two Zest Lab flavors and see what the bottle could look like. Because the brand is fictional, mixes are a design idea only.</p></details><details><summary>Can I sign up for emails?</summary><p>The email field is a visual demo only. Nothing you type is sent or saved.</p></details></div></div></section>
+<section class="signup" id="signup"><div class="shell reveal"><span class="eyebrow">Stay in the loop</span><h2>More zest,<br>straight to you.</h2><p>New flavors, fresh thoughts, and a little inbox sunshine.</p><form class="email-form" id="emailForm"><input type="email" aria-label="Email address" placeholder="you@email.com" required><button>Sign me up</button></form><p class="form-note" id="formNote" role="status"></p></div></section></main>
+<a class="sticky-shop" href="#flavors">Explore flavors ✦</a>
+<footer><div class="shell footer-grid"><div><a class="logo" style="color:#fff" href="#top"><b>Z</b>ZEST LAB</a><p>Hydration, with a twist. A fictional brand concept for a web design project.</p></div><div><strong>Explore</strong><a href="#flavors">Flavors</a><a href="#mix">Mix Lab</a><a href="#quiz">Quiz</a><a href="#ingredients">Ingredients</a></div><div><strong>Say hey</strong><a href="#signup">Email list</a><a href="#faq">Questions</a></div></div><div class="shell legal"><span>© 2026 Zest Lab. Fictional brand concept.</span><span>Made with bright ideas and no real-product claims.</span></div></footer>
+<script>
+document.documentElement.classList.add('js');
+const flavors={
+citrus:{number:'Flavor 01',name:'Citrus Spark',short:['Citrus','Spark'],fruits:['lemon','orange'],title:'Citrus<br>Spark.',desc:'A sunlit squeeze of lemon and orange. Bright enough to wake up your water routine, smooth enough to sip all day.',tags:['lemon','orange','sunny'],info:'Yellow-orange · crisp & citrusy',accent:'#ffbd28',accent2:'#ff742d',soft:'#fff5d9'},
+berry:{number:'Flavor 02',name:'Berry Wave',short:['Berry','Wave'],fruits:['blueberry','raspberry'],title:'Berry<br>Wave.',desc:'Blueberry and raspberry notes with a deep, juicy mood. Like your favorite late-night playlist, but in a bottle.',tags:['blueberry','raspberry','deep'],info:'Deep purple · smooth & juicy',accent:'#7152c9',accent2:'#db4c91',soft:'#f2edff'},
+mint:{number:'Flavor 03',name:'Mint Fresh',short:['Mint','Fresh'],fruits:['cucumber','mint'],title:'Mint<br>Fresh.',desc:'Cucumber meets cool mint for the cleanest reset on your shelf. Crisp, green, and ready for a fresh start.',tags:['cucumber','mint','cool'],info:'Fresh green · clean & cool',accent:'#76c985',accent2:'#29a47b',soft:'#e8fae9'},
+tropic:{number:'Flavor 04',name:'Tropic Glow',short:['Tropic','Glow'],fruits:['mango','pineapple'],title:'Tropic<br>Glow.',desc:'Mango and pineapple bring vacation energy to the everyday. Warm, golden, and always a little extra.',tags:['mango','pineapple','glow'],info:'Orange-pink · warm & tropical',accent:'#ff9a3d',accent2:'#f05d7d',soft:'#fff0df'}};
+const order=['citrus','berry','mint','tropic'];
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const root=document.documentElement;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let current='citrus';
+
+/* Bubbles, wiggle and pour effects */
+function addBubbles(liquid,n){const f=document.createElement('i');f.className='fizz';liquid.appendChild(f);for(let i=0;i<n;i++){const b=document.createElement('b');b.className='bub';const s=4+Math.random()*7;b.style.cssText=`left:${8+Math.random()*80}%;width:${s}px;height:${s}px;animation-duration:${2.4+Math.random()*2.6}s;animation-delay:${-Math.random()*4}s`;f.appendChild(b)}}
+$$('.liquid').forEach(l=>addBubbles(l,8));
+function burst(bottle){if(reduce)return;const f=bottle.querySelector('.fizz');for(let i=0;i<16;i++){const b=document.createElement('b');b.className='bub burst';const s=5+Math.random()*10;b.style.cssText=`left:${5+Math.random()*85}%;width:${s}px;height:${s}px;animation-duration:${.8+Math.random()*.8}s;animation-iteration-count:1;animation-delay:${Math.random()*.25}s`;f.appendChild(b);b.addEventListener('animationend',()=>b.remove())}}
+function wiggle(el){if(reduce)return;el.classList.remove('wiggle');void el.offsetWidth;el.classList.add('wiggle')}
+function pour(bottle){if(reduce)return;const l=bottle.querySelector('.liquid');l.classList.remove('pour');void l.offsetWidth;l.classList.add('pour')}
+
+/* Flavor picker */
+function setFlavor(key){const f=flavors[key];current=key;root.style.setProperty('--accent',f.accent);root.style.setProperty('--accent2',f.accent2);root.style.setProperty('--soft',f.soft);root.style.setProperty('--glow',f.accent+'44');
+$('#labelName').innerHTML=f.short.join('<br>');$('#flavorBottleName').innerHTML=f.short.join('<br>');$('#flavorNumber').textContent=f.number;$('#flavorTitle').innerHTML=f.title;$('#flavorDescription').textContent=f.desc;$('#flavorInfo').textContent=f.info;$('#tasteTags').innerHTML=f.tags.map(t=>`<span>${t}</span>`).join('');
+$$('[data-flavor]').forEach(b=>{const on=b.dataset.flavor===key;b.classList.toggle('active',on);b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});
+wiggle($('#heroBottle'));pour($('#flavorBottle'))}
+function step(d){setFlavor(order[(order.indexOf(current)+d+order.length)%order.length])}
+$$('[data-flavor]').forEach(b=>{b.addEventListener('click',()=>setFlavor(b.dataset.flavor));b.addEventListener('keydown',e=>{const keys={ArrowRight:1,ArrowLeft:-1};if(!(e.key in keys))return;e.preventDefault();step(keys[e.key]);$(`[data-flavor="${current}"]`).focus()})});
+$('#prevFlavor').addEventListener('click',()=>step(-1));$('#nextFlavor').addEventListener('click',()=>step(1));
+const wrap=$('.flavor-bottle-wrap');let sx=null;
+wrap.addEventListener('pointerdown',e=>{sx=e.clientX});
+wrap.addEventListener('pointerup',e=>{if(sx===null)return;const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>40)step(dx<0?1:-1);else{wiggle($('#flavorBottle'));burst($('#flavorBottle'))}});
+wrap.addEventListener('pointercancel',()=>{sx=null});
+$('#heroBottle').addEventListener('click',()=>{step(1);burst($('#heroBottle'));$('#tapHint').classList.add('gone')});
+
+/* Hero tilt, scroll spin and progress bar */
+const tilt=$('#heroTilt'),hero=$('.hero');let tx=0,ty=0,ticking=false;
+function update(){ticking=false;const max=root.scrollHeight-innerHeight;$('#progress').style.transform=`scaleX(${max>0?scrollY/max:0})`;if(reduce)return;const y=Math.min(scrollY/900,1);tilt.style.setProperty('--spin',(y*42)+'deg');tilt.style.setProperty('--zoom',1+y*.22);tilt.style.setProperty('--tx',tx+'deg');tilt.style.setProperty('--ty',ty+'deg')}
+function req(){if(!ticking){ticking=true;requestAnimationFrame(update)}}
+addEventListener('scroll',req,{passive:true});addEventListener('resize',req);update();
+if(!reduce&&matchMedia('(hover: hover) and (pointer: fine)').matches){hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();tx=((e.clientX-r.left)/r.width-.5)*24;ty=-((e.clientY-r.top)/r.height-.5)*14;req()});hero.addEventListener('pointerleave',()=>{tx=ty=0;req()})}
+
+/* Sticky button: only shows between the hero and the signup, never over the flavor section */
+const sticky=$('.sticky-shop'),seen=new Map();
+const stickyObs=new IntersectionObserver(es=>{es.forEach(e=>seen.set(e.target,e.isIntersecting));sticky.classList.toggle('on',![...seen.values()].some(Boolean))},{threshold:0});
+[$('.hero'),$('#flavors'),$('#signup'),$('footer')].forEach(x=>stickyObs.observe(x));
+
+/* Mobile menu */
+const burger=$('.hamburger'),links=$('.links');
+burger.addEventListener('click',()=>{links.classList.toggle('open');burger.setAttribute('aria-expanded',links.classList.contains('open'))});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');burger.setAttribute('aria-expanded','false')}));
+
+/* Scroll reveals and count-up numbers */
+const observer=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');observer.unobserve(e.target)}}),{threshold:.14});$$('.reveal').forEach(x=>observer.observe(x));
+const numberObserver=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=+el.dataset.count;numberObserver.unobserve(el);if(reduce||!t){el.textContent=t;return}const start=performance.now();const tick=n=>{const p=Math.min((n-start)/1000,1);el.textContent=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}),{threshold:.6});
+$$('[data-count]').forEach(x=>{x.textContent='0';numberObserver.observe(x)});
+
+/* Mix Lab */
+const mix={picks:['citrus','berry'],zest:3,fizz:true};
+const zestWords=['Barely there','Mellow','Balanced','Bold','Max zest'],zestDesc=['light','mellow','balanced','bold','super-zesty'];
+function renderMix(){$$('.chip').forEach(c=>c.setAttribute('aria-pressed',mix.picks.includes(c.dataset.mix)));
+const a=mix.picks[0],b=mix.picks[1]||mix.picks[0],A=flavors[a],B=flavors[b],bottle=$('#mixBottle');
+bottle.style.setProperty('--bottle',A.accent);bottle.style.setProperty('--bottle2',B.accent2);$('#mixStage').style.setProperty('--mix1',A.accent);
+bottle.querySelector('.liquid').style.filter=`saturate(${.4+mix.zest*.2}) brightness(${1.14-mix.zest*.035})`;
+bottle.classList.toggle('still',!mix.fizz);
+const name=a===b?A.name:A.short[0]+' '+B.short[1];$('#mixName').textContent=name;$('#mixLabel').innerHTML=name.replace(' ','<br>');
+const fruits=a===b?A.fruits.join(' & '):`${A.fruits.join(' & ')} meets ${B.fruits.join(' & ')}`;
+const z=zestWords[mix.zest-1];$('#zestOut').textContent=z;$('#zest').setAttribute('aria-valuetext',z);
+$('#mixDesc').textContent=`A ${zestDesc[mix.zest-1]}, ${mix.fizz?'sparkling':'still'} mix: ${fruits}.`;
+$$('[data-fizz]').forEach(x=>x.setAttribute('aria-pressed',(x.dataset.fizz==='1')===mix.fizz))}
+$$('.chip').forEach(c=>c.addEventListener('click',()=>{const k=c.dataset.mix,i=mix.picks.indexOf(k);if(i>-1){if(mix.picks.length>1)mix.picks.splice(i,1)}else{mix.picks.push(k);if(mix.picks.length>2)mix.picks.shift()}renderMix();pour($('#mixBottle'));wiggle($('#mixBottle'))}));
+$('#zest').addEventListener('input',e=>{mix.zest=+e.target.value;renderMix()});
+$$('[data-fizz]').forEach(x=>x.addEventListener('click',()=>{mix.fizz=x.dataset.fizz==='1';renderMix();if(mix.fizz)burst($('#mixBottle'))}));
+$('#shakeMix').addEventListener('click',()=>{wiggle($('#mixBottle'));if(mix.fizz)burst($('#mixBottle'))});
+$('#surpriseMix').addEventListener('click',()=>{const s=[...order].sort(()=>Math.random()-.5);mix.picks=s.slice(0,2);mix.zest=1+Math.floor(Math.random()*5);mix.fizz=Math.random()>.35;$('#zest').value=mix.zest;renderMix();pour($('#mixBottle'));wiggle($('#mixBottle'));if(mix.fizz)burst($('#mixBottle'))});
+renderMix();
+
+/* Quiz */
+const questions=[
+{q:'Your ideal weekend starts with…',a:[['☀️ An early, sunny walk','citrus'],['🎧 A playlist and a long drive','berry'],['🌿 A slow, calm morning','mint'],['🏖️ Daydreaming about a beach','tropic']]},
+{q:'Pick a color mood.',a:[['🟡 Golden and bright','citrus'],['🟣 Deep and moody','berry'],['🟢 Cool and fresh','mint'],['🟠 Sunset glow','tropic']]},
+{q:'What’s your energy today?',a:[['⚡ Let’s go!','citrus'],['🌙 Chill but curious','berry'],['🧊 Clean slate','mint'],['🌴 Vacation mode','tropic']]}];
+let qi=0,score={},last='citrus',match='citrus';
+function renderQ(){const q=questions[qi];$('#quizStep').textContent=`Question ${qi+1} of ${questions.length}`;$('#quizQ').textContent=q.q;$('#quizBar').style.width=(qi/questions.length*100)+'%';const box=$('#answers');box.innerHTML=q.a.map(([t,k])=>`<button class="answer" type="button" data-result="${k}">${t}</button>`).join('');if(!reduce){box.classList.remove('swap');void box.offsetWidth;box.classList.add('swap')}}
+$('#answers').addEventListener('click',e=>{const b=e.target.closest('.answer');if(!b)return;last=b.dataset.result;score[last]=(score[last]||0)+1;qi++;if(qi<questions.length){renderQ();$('#answers .answer').focus({preventScroll:true})}else showResult()});
+function showResult(){const max=Math.max(...Object.values(score));match=score[last]===max?last:order.find(k=>score[k]===max);const f=flavors[match];
+$('#quizBar').style.width='100%';$('#quizQuestion').hidden=true;$('#result').hidden=false;
+const rb=$('#resultBottle');rb.style.setProperty('--r1',f.accent);rb.style.setProperty('--r2',f.accent2);rb.style.animation='none';void rb.offsetWidth;rb.style.animation='';
+$('#resultName').textContent=f.name;$('#resultText').textContent=f.desc;$('#seeFlavor').textContent=`See ${f.name} →`;$('#resultName').focus({preventScroll:true});setFlavor(match)}
+$('#seeFlavor').addEventListener('click',()=>{setFlavor(match);$('#flavors').scrollIntoView({behavior:reduce?'auto':'smooth'})});
+$('#tryAgain').addEventListener('click',()=>{qi=0;score={};$('#result').hidden=true;$('#quizQuestion').hidden=false;renderQ();$('#answers .answer').focus({preventScroll:true})});
+renderQ();
+
+/* Email demo + confetti */
+function confetti(){if(reduce)return;const s=$('#signup'),r=$('#emailForm').getBoundingClientRect(),sr=s.getBoundingClientRect(),cols=['#ffbd28','#7152c9','#76c985','#f05d7d','#fff','#15151b'];
+for(let i=0;i<44;i++){const c=document.createElement('i');c.className='confetto';c.style.background=cols[i%cols.length];c.style.left=(r.left+r.width/2-sr.left)+'px';c.style.top=(r.top+r.height/2-sr.top)+'px';s.appendChild(c);const a=Math.random()*Math.PI*2,d=110+Math.random()*280;
+c.animate([{transform:'translate(-50%,-50%) rotate(0deg)',opacity:1},{transform:`translate(calc(-50% + ${Math.cos(a)*d}px),calc(-50% + ${Math.sin(a)*d-60}px)) rotate(${Math.random()*720}deg)`,opacity:0}],{duration:1100+Math.random()*700,easing:'cubic-bezier(.2,.8,.2,1)'}).onfinish=()=>c.remove()}}
+$('#emailForm').addEventListener('submit',e=>{e.preventDefault();$('#formNote').textContent='You’re on the list! (Demo only — nothing was sent or saved.)';e.target.reset();confetti()});
+</script>
+<script>
+/* The Twist: a 3D citrus-peel ribbon that wraps the hero bottle and runs through the whole page as you scroll */
+(()=>{
+const cv=document.getElementById('twist');if(!cv)return;
+const gl=cv.getContext('webgl',{alpha:true,antialias:true,premultipliedAlpha:true});
+if(!gl){cv.remove();return}
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const hp=gl.getShaderPrecisionFormat(gl.FRAGMENT_SHADER,gl.HIGH_FLOAT).precision>0?'highp':'mediump';
+const VS=`precision highp float;
+attribute vec3 aC;attribute vec3 aT;attribute vec3 aN;attribute float aS;attribute float aSide;
+uniform vec2 uView;uniform float uScroll,uTime,uReveal,uHW,uSpin,uWave,uShadow;
+varying vec3 vPos;varying vec3 vNorm;varying float vS;varying float vSide;
+void main(){
+ vec3 T=normalize(aT);vec3 N=normalize(aN);vec3 B=cross(T,N);
+ float th=aS*.011+uTime*.5+uSpin;
+ vec3 d=N*cos(th)+B*sin(th);
+ float tip=smoothstep(0.,1.,clamp((uReveal-aS)/70.,0.,1.));
+ float tail=clamp(aS/50.,0.,1.);
+ float hw=uHW*tip*(.3+.7*tail);
+ vec3 c=aC+N*sin(aS*.018-uTime*2.4)*uWave;
+ vec3 p=c+d*aSide*hw;
+ vPos=p;vNorm=normalize(cross(T,d));vS=aS;vSide=aSide;
+ vec2 q=p.xy+uShadow*vec2(7.,13.);
+ gl_Position=vec4(q.x/uView.x*2.-1.,1.-2.*(q.y-uScroll)/uView.y,-p.z/2000.,1.);
+}`;
+const FS=`precision ${hp} float;
+uniform float uReveal,uShadow,uMaskR;uniform vec3 uC1,uC2;uniform vec4 uMask;
+varying vec3 vPos;varying vec3 vNorm;varying float vS;varying float vSide;
+void main(){
+ if(vS>uReveal)discard;
+ if(vPos.z<0.){
+  vec2 ctr=(uMask.xy+uMask.zw)*.5;vec2 h=(uMask.zw-uMask.xy)*.5-uMaskR;
+  vec2 dd=abs(vPos.xy-ctr)-h;
+  if(length(max(dd,0.))+min(max(dd.x,dd.y),0.)-uMaskR<0.)discard;
+ }
+ float edge=smoothstep(0.,.22,1.-abs(vSide));
+ if(uShadow>.5){gl_FragColor=vec4(0.,0.,0.,.14*edge);return;}
+ vec3 base=mix(uC1,uC2,.62+.38*sin(vS*.004))*.94;
+ vec3 n=normalize(vNorm);
+ if(!gl_FrontFacing){base=mix(base,vec3(1.,.97,.88),.62);}
+ if(n.z<0.)n=-n;
+ vec3 L=normalize(vec3(-.45,-.6,.66));
+ float diff=max(dot(n,L),0.);
+ float spec=pow(max(dot(n,normalize(L+vec3(0.,0.,1.))),0.),38.);
+ float rim=pow(1.-abs(n.z),2.);
+ float amb=gl_FrontFacing?.5:.8;
+ vec3 col=base*(amb+.55*diff)+vec3(spec*.75)+base*rim*.18;
+ col*=.9+.1*edge;
+ gl_FragColor=vec4(col*edge,edge);
+}`;
+function sh(t,s){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(o);return o}
+let prog;try{prog=gl.createProgram();gl.attachShader(prog,sh(gl.VERTEX_SHADER,VS));gl.attachShader(prog,sh(gl.FRAGMENT_SHADER,FS));gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw 0}catch(e){cv.remove();return}
+gl.useProgram(prog);
+const A={};['aC','aT','aN','aS','aSide'].forEach(n=>A[n]=gl.getAttribLocation(prog,n));
+const U={};['uView','uScroll','uTime','uReveal','uHW','uSpin','uWave','uShadow','uMaskR','uC1','uC2','uMask'].forEach(n=>U[n]=gl.getUniformLocation(prog,n));
+const buf=gl.createBuffer();
+let count=0,total=1,ys=null,ss=null,W=0,H=0,dpr=1;
+
+/* ---------- path building (page pixels: x right, y down, z toward viewer) ---------- */
+const add=(a,b)=>[a[0]+b[0],a[1]+b[1],a[2]+b[2]],sub=(a,b)=>[a[0]-b[0],a[1]-b[1],a[2]-b[2]],mul=(a,k)=>[a[0]*k,a[1]*k,a[2]*k],dot=(a,b)=>a[0]*b[0]+a[1]*b[1]+a[2]*b[2],len=a=>Math.hypot(a[0],a[1],a[2]),norm=a=>{const l=len(a)||1;return mul(a,1/l)},cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+function catmull(P){ /* centripetal Catmull-Rom, sampled about every 4px */
+ const out=[];const ext=[sub(mul(P[0],2),P[1]),...P,sub(mul(P[P.length-1],2),P[P.length-2])];
+ for(let i=1;i<ext.length-2;i++){
+  const p0=ext[i-1],p1=ext[i],p2=ext[i+1],p3=ext[i+2];
+  const kt=(a,b)=>Math.pow(Math.max(len(sub(b,a)),1e-4),.5);
+  const t0=0,t1=t0+kt(p0,p1),t2=t1+kt(p1,p2),t3=t2+kt(p2,p3);
+  const n=Math.max(2,Math.ceil(len(sub(p2,p1))/4));
+  for(let j=0;j<n;j++){
+   const t=t1+(t2-t1)*j/n;
+   const A1=add(mul(p0,(t1-t)/(t1-t0)),mul(p1,(t-t0)/(t1-t0))),A2=add(mul(p1,(t2-t)/(t2-t1)),mul(p2,(t-t1)/(t2-t1))),A3=add(mul(p2,(t3-t)/(t3-t2)),mul(p3,(t-t2)/(t3-t2)));
+   const B1=add(mul(A1,(t2-t)/(t2-t0)),mul(A2,(t-t0)/(t2-t0))),B2=add(mul(A2,(t3-t)/(t3-t1)),mul(A3,(t-t1)/(t3-t1)));
+   out.push(add(mul(B1,(t2-t)/(t2-t1)),mul(B2,(t-t1)/(t2-t1))));
+  }
+ }
+ out.push(P[P.length-1]);return out;
+}
+const pr=el=>{const r=el.getBoundingClientRect();return{x:r.left,y:r.top+scrollY,w:r.width,h:r.height}};
+function controlPoints(){
+ const tilt=document.getElementById('heroTilt');
+ const secs=[...document.querySelectorAll('main > section')];
+ if(!tilt||secs.length<2)return null;
+ /* use layout size (ignores the scroll spin/zoom transforms) */
+ let ox=0,oy=0;for(let e=tilt;e;e=e.offsetParent){ox+=e.offsetLeft;oy+=e.offsetTop}
+ const hs=parseFloat(getComputedStyle(tilt).getPropertyValue('--hs'))||1;
+ const tcx=ox+tilt.offsetWidth/2,tcy=oy+tilt.offsetHeight/2,bh=tilt.offsetHeight||430;
+ const g={x:tcx-82*hs,y:tcy+(77-bh/2)*hs,w:164*hs,h:(bh-77)*hs},mob=W<700;
+ const margin=(W-Math.min(W,1180))/2;
+ const eL=margin>=70?margin*.5:10,eR=W-eL,edge=s=>s?eR:eL,dir=s=>s?-1:1;
+ const P=[];
+ const cx=g.x+g.w/2,rx=g.w*.82,rz=g.w*.7,y0=g.y+12,y1=g.y+g.h*.95,turns=2.5;
+ P.push([W+160,y0-150,0],[cx+rx*1.3,y0-55,30]);
+ const M=Math.round(turns*14);
+ for(let i=0;i<=M;i++){const a=Math.PI/2+i/M*turns*Math.PI*2;P.push([cx+rx*Math.sin(a),y0+(y1-y0)*i/M,rz*Math.cos(a)])}
+ const ex=P[P.length-1];let s=ex[0]<W/2?0:1;
+ const bounds=secs.slice(1).map(el=>pr(el).y);
+ let y=ex[1];
+ P.push([(ex[0]+edge(s))/2,y+60,40]);
+ bounds.forEach((by,k)=>{
+  const yA=by-70;let i=0;
+  for(let yy=y+260;yy<yA-120;yy+=300,i++)P.push([edge(s)+dir(s)*(i%2?7:0),yy,i%2?45:-45]);
+  P.push([edge(s),yA,0],[W*.5+dir(s)*W*.06,by,95],[edge(1-s),by+70,0]);
+  s=1-s;y=by+70;
+ });
+ const su=pr(secs[secs.length-1]);
+ const cy=su.y+su.h-(mob?44:58),ccx=W/2;
+ for(let yy=y+260;yy<cy-160;yy+=300)P.push([edge(s),yy,0]);
+ P.push([edge(s),cy-110,0],[ccx+dir(s)*-1*90,cy-30,50]);
+ const R0=mob?30:40,T2=1.6;
+ for(let i=0;i<=24;i++){const a=i/24*T2*Math.PI*2,r=R0*(1-.62*i/24);P.push([ccx+Math.cos(a+Math.PI)*r*dir(s)*-1,cy+Math.sin(a+Math.PI)*r*.55,-Math.sin(a)*r*.9])}
+ return P;
+}
+function build(){
+ W=document.documentElement.clientWidth;H=innerHeight;dpr=Math.min(devicePixelRatio||1,2);
+ cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+ const P=controlPoints();if(!P){count=0;return}
+ const X=catmull(P),n=X.length;
+ const T=[],S=new Float32Array(n);
+ for(let i=0;i<n;i++){T.push(norm(sub(X[Math.min(n-1,i+1)],X[Math.max(0,i-1)])));if(i)S[i]=S[i-1]+len(sub(X[i],X[i-1]))}
+ /* rotation-minimizing frames (double reflection) so the twist never jumps */
+ const R=[];let r0=cross(T[0],[0,0,1]);R.push(len(r0)<1e-3?[1,0,0]:norm(r0));
+ for(let i=0;i<n-1;i++){
+  const v1=sub(X[i+1],X[i]),c1=dot(v1,v1);
+  if(c1<1e-8){R.push(R[i]);continue}
+  const rL=sub(R[i],mul(v1,2/c1*dot(v1,R[i]))),tL=sub(T[i],mul(v1,2/c1*dot(v1,T[i])));
+  const v2=sub(T[i+1],tL),c2=dot(v2,v2);
+  R.push(norm(c2<1e-10?rL:sub(rL,mul(v2,2/c2*dot(v2,rL)))));
+ }
+ const data=new Float32Array(n*2*11);let o=0;
+ for(let i=0;i<n;i++)for(const side of[-1,1]){data.set(X[i],o);data.set(T[i],o+3);data.set(R[i],o+6);data[o+9]=S[i];data[o+10]=side;o+=11}
+ gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW);
+ count=n*2;total=S[n-1];ss=S;
+ ys=new Float32Array(n);let m=-1e9;for(let i=0;i<n;i++){m=Math.max(m,X[i][1]);ys[i]=m}
+ dirty=true;
+}
+function revealFor(sy){
+ if(!ys)return 0;
+ const maxS=document.documentElement.scrollHeight-H;
+ if(sy>=maxS-4)return total+80;
+ const lim=sy+H*.8;let lo=0,hi=ys.length-1;
+ if(ys[hi]<=lim)return total+80;
+ while(lo<hi){const mid=(lo+hi)>>1;if(ys[mid]>lim)hi=mid;else lo=mid+1}
+ return ss[lo];
+}
+
+/* ---------- colors follow the current flavor ---------- */
+const hex=h=>{h=(h||'').trim().replace('#','');if(h.length===3)h=h.split('').map(c=>c+c).join('');const v=parseInt(h.slice(0,6),16);return isNaN(v)?null:[(v>>16&255)/255,(v>>8&255)/255,(v&255)/255]};
+const rootCS=()=>getComputedStyle(document.documentElement);
+let c1=hex(rootCS().getPropertyValue('--accent'))||[1,.75,.16],c2=hex(rootCS().getPropertyValue('--accent2'))||[1,.49,.16];
+let t1=c1.slice(),t2=c2.slice();
+setInterval(()=>{const cs=rootCS();t1=hex(cs.getPropertyValue('--accent'))||t1;t2=hex(cs.getPropertyValue('--accent2'))||t2},200);
+
+/* ---------- interaction ---------- */
+let spin=0,spinV=0,wave=0,waveKick=0,time=0,reveal=reduce?0:0,lastY=scrollY,dirty=true;
+const kick=(v,w)=>{if(reduce)return;spinV+=v;waveKick=Math.max(waveKick,w||0)};
+document.getElementById('heroBottle')?.addEventListener('click',()=>kick(9,6));
+document.getElementById('shakeMix')?.addEventListener('click',()=>kick(7,14));
+document.getElementById('surpriseMix')?.addEventListener('click',()=>kick(5,8));
+document.getElementById('emailForm')?.addEventListener('submit',()=>kick(16,16));
+addEventListener('scroll',()=>{dirty=true},{passive:true});
+let rt;const rebuild=()=>{clearTimeout(rt);rt=setTimeout(build,160)};
+addEventListener('resize',rebuild);
+if('ResizeObserver'in window)new ResizeObserver(rebuild).observe(document.querySelector('main'));
+document.fonts&&document.fonts.ready.then(rebuild);
+addEventListener('load',rebuild);
+
+/* ---------- draw ---------- */
+gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.clearColor(0,0,0,0);
+let last=performance.now();
+function frame(now){
+ const dt=Math.min(.05,(now-last)/1000);last=now;
+ const sy=scrollY,vel=Math.abs(sy-lastY);lastY=sy;
+ const target=revealFor(sy);
+ let moving=false;
+ if(reduce){if(reveal!==target){reveal=target;dirty=true}}
+ else{
+  time+=dt;spin+=spinV*dt;spinV*=Math.exp(-dt*2.4);
+  const wt=Math.min(16,vel*.5)+waveKick;waveKick*=Math.exp(-dt*3);
+  wave+=(wt-wave)*Math.min(1,dt*5);
+  reveal+=(target-reveal)*Math.min(1,dt*(reveal<target?2.6:4));
+  moving=true;
+ }
+ for(let k=0;k<3;k++){const a=c1[k]+(t1[k]-c1[k])*Math.min(1,dt*4),b=c2[k]+(t2[k]-c2[k])*Math.min(1,dt*4);if(Math.abs(a-c1[k])+Math.abs(b-c2[k])>1e-4)dirty=true;c1[k]=a;c2[k]=b}
+ if((moving||dirty)&&count){draw(sy)}
+ dirty=false;requestAnimationFrame(frame);
+}
+function draw(sy){
+ gl.viewport(0,0,cv.width,cv.height);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+ const st=11*4,offs={aC:0,aT:3,aN:6,aS:9,aSide:10},sz={aC:3,aT:3,aN:3,aS:1,aSide:1};
+ for(const k in A){if(A[k]<0)continue;gl.enableVertexAttribArray(A[k]);gl.vertexAttribPointer(A[k],sz[k],gl.FLOAT,false,st,offs[k]*4)}
+ const mob=W<700;
+ gl.uniform2f(U.uView,W,H);gl.uniform1f(U.uScroll,sy);gl.uniform1f(U.uTime,time);gl.uniform1f(U.uReveal,reveal);
+ gl.uniform1f(U.uHW,mob?8:14);gl.uniform1f(U.uSpin,spin);gl.uniform1f(U.uWave,wave);
+ gl.uniform3fv(U.uC1,c1);gl.uniform3fv(U.uC2,c2);
+ const b=document.querySelector('#heroBottle .glass');let m=[0,0,0,0],mr=0;
+ if(b){const r=b.getBoundingClientRect();m=[r.left,r.top+sy,r.right,r.bottom+sy];mr=Math.min(r.width,r.height)*.22}
+ gl.uniform4fv(U.uMask,m);gl.uniform1f(U.uMaskR,mr);
+ gl.disable(gl.DEPTH_TEST);gl.uniform1f(U.uShadow,1);gl.drawArrays(gl.TRIANGLE_STRIP,0,count);
+ gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.uniform1f(U.uShadow,0);gl.drawArrays(gl.TRIANGLE_STRIP,0,count);
+}
+build();
+if(reduce)reveal=revealFor(scrollY);
+requestAnimationFrame(frame);
+})();
+</script>
+</body></html>
